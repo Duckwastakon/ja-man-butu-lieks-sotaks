@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://bwyqbf65272fl"]
+
+[ext_resource type="Script" uid="uid://byf5ro2vjn34y" path="res://mouse.gd" id="1_8f81w"]
+[ext_resource type="Texture2D" uid="uid://c21rbe4fqja7b" path="res://pele_tuksa.png" id="2_tewyd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1jbr0"]
+size = Vector2(40, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2ce7k"]
+size = Vector2(28, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tewyd"]
+size = Vector2(56, 20)
+
+[node name="Mouse" type="CharacterBody2D" unique_id=1553160877]
+script = ExtResource("1_8f81w")
+
+[node name="DMG" type="Area2D" parent="." unique_id=170545715]
+collision_layer = 4
+collision_mask = 4
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="DMG" unique_id=2133665065]
+position = Vector2(-4, 0)
+shape = SubResource("RectangleShape2D_1jbr0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=988186427]
+position = Vector2(-6, 0)
+shape = SubResource("RectangleShape2D_2ce7k")
+
+[node name="Pele" type="Sprite2D" parent="." unique_id=1103141058]
+position = Vector2(-4.000001, 2.0000005)
+scale = Vector2(1.75, 2.1250002)
+texture = ExtResource("2_tewyd")
+
+[node name="TakeDmg" type="Area2D" parent="." unique_id=1174849703]
+collision_layer = 2
+collision_mask = 2
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TakeDmg" unique_id=1775497699]
+position = Vector2(-4, 0)
+shape = SubResource("RectangleShape2D_tewyd")
+
+[connection signal="area_entered" from="TakeDmg" to="." method="_on_take_dmg_area_entered"]

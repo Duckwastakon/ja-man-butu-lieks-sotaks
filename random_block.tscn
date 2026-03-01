@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://b7g8het5ptpm2"]
+
+[ext_resource type="Script" uid="uid://ccfbmmt3uc42e" path="res://GenerateBlock.gd" id="1_7irwy"]
+[ext_resource type="Texture2D" uid="uid://b060ee5xjidg3" path="res://Blocks/Dirt1.png" id="2_ju084"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7irwy"]
+size = Vector2(32, 32)
+
+[node name="RandomBlock" type="StaticBody2D" unique_id=15789624]
+script = ExtResource("1_7irwy")
+
+[node name="Dirt1" type="Sprite2D" parent="." unique_id=272338457]
+position = Vector2(-4.7683716e-07, -4.7683716e-07)
+scale = Vector2(2, 2)
+texture = ExtResource("2_ju084")
+
+[node name="Ore" type="Sprite2D" parent="." unique_id=1379788930]
+position = Vector2(-4.7683716e-07, -4.7683716e-07)
+scale = Vector2(2, 2)
+
+[node name="Breaking" type="Sprite2D" parent="." unique_id=743347563]
+position = Vector2(-4.7683716e-07, -4.7683716e-07)
+scale = Vector2(2, 2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2085281777]
+shape = SubResource("RectangleShape2D_7irwy")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=791509796]
+collision_layer = 2
+collision_mask = 2
+monitorable = false
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Area2D" unique_id=1435386686]
+shape = SubResource("RectangleShape2D_7irwy")
+
+[node name="Area2D2" type="Area2D" parent="." unique_id=603755203]
+collision_layer = 1024
+collision_mask = 1024
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Area2D2" unique_id=1428062963]
+shape = SubResource("RectangleShape2D_7irwy")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=2000606817]
+emitting = false
+lifetime = 0.3
+one_shot = true
+explosiveness = 1.0
+randomness = 1.0
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 100.0
+angular_velocity_min = -50.0
+angular_velocity_max = 50.0
+linear_accel_min = -10.0
+radial_accel_min = -60.0
+radial_accel_max = 60.0
+damping_max = 5.0
+scale_amount_min = 3.0
+scale_amount_max = 7.0
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

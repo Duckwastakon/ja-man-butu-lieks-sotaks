@@ -1,0 +1,158 @@
+[gd_scene format=3 uid="uid://b8fi4du28f62h"]
+
+[ext_resource type="Script" uid="uid://dtcixjqsamyww" path="res://shop.gd" id="1_blqjs"]
+[ext_resource type="PackedScene" uid="uid://c8lhnn6qfdugo" path="res://player.tscn" id="2_e7rdd"]
+[ext_resource type="PackedScene" uid="uid://jf515c6qbh4p" path="res://pedestals.tscn" id="4_fgaav"]
+[ext_resource type="Texture2D" uid="uid://dpptx1kl0w6d4" path="res://ItemSprites/veikals.png" id="5_6lah5"]
+[ext_resource type="Texture2D" uid="uid://c7sd6vkc7rb0a" path="res://A/pingvins1.png" id="5_gmb2m"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_fgaav"]
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fgaav"]
+size = Vector2(176, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_blqjs"]
+size = Vector2(60, 458)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6lah5"]
+size = Vector2(513, 36)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gmb2m"]
+size = Vector2(528, 32)
+
+[sub_resource type="Gradient" id="Gradient_8kdgp"]
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_myf4l"]
+gradient = SubResource("Gradient_8kdgp")
+
+[node name="Shop" type="Node2D" unique_id=1661114805]
+script = ExtResource("1_blqjs")
+
+[node name="ColorRect5" type="ColorRect" parent="." unique_id=1879289071]
+offset_left = 528.0
+offset_top = 136.0
+offset_right = 622.323
+offset_bottom = 258.5442
+
+[node name="BossAsked" type="Label" parent="." unique_id=473196726]
+offset_left = 528.0
+offset_top = 168.0
+offset_right = 623.0
+offset_bottom = 256.0
+text = "Money
+needed:
+1000$"
+label_settings = SubResource("LabelSettings_fgaav")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Arrow" type="Label" parent="." unique_id=1591708206]
+offset_left = 24.0
+offset_top = 208.0
+offset_right = 135.0
+offset_bottom = 304.0
+text = "CAVE BELOW"
+label_settings = SubResource("LabelSettings_fgaav")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DayMarker" type="Label" parent="." unique_id=2007562151]
+offset_left = 528.0
+offset_top = 136.0
+offset_right = 623.0
+offset_bottom = 160.0
+text = "Day: 1"
+label_settings = SubResource("LabelSettings_fgaav")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Player" parent="." unique_id=1571049023 instance=ExtResource("2_e7rdd")]
+position = Vector2(432, 304)
+
+[node name="Blocks" type="Node2D" parent="." unique_id=748904068]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=757975347]
+position = Vector2(88, 384)
+collision_layer = 4
+collision_mask = 4
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1882823468]
+shape = SubResource("RectangleShape2D_fgaav")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=366233750]
+z_index = -6
+offset_top = -56.0
+offset_right = 640.0
+offset_bottom = 328.0
+color = Color(1, 0.96862745, 0.8784314, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=2044000062]
+offset_left = -200.0
+offset_bottom = 792.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=963710881]
+offset_left = 640.0
+offset_right = 840.0
+offset_bottom = 792.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="." unique_id=1412085187]
+offset_left = -24.0
+offset_top = 360.0
+offset_right = 840.0
+offset_bottom = 792.0
+color = Color(0, 0, 0, 1)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=458176532]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1962593679]
+position = Vector2(-28, 219)
+shape = SubResource("RectangleShape2D_blqjs")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=2072344850]
+position = Vector2(670, 208)
+shape = SubResource("RectangleShape2D_blqjs")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=648581402]
+position = Vector2(416.5, 430)
+shape = SubResource("RectangleShape2D_6lah5")
+
+[node name="Pedestals" parent="." unique_id=1892599185 instance=ExtResource("4_fgaav")]
+position = Vector2(328, 328)
+
+[node name="Veikals" type="Sprite2D" parent="." unique_id=1751832071]
+z_index = -6
+position = Vector2(328, 224)
+scale = Vector2(1.7812494, 1.7812499)
+texture = ExtResource("5_6lah5")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1707370025]
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D2" unique_id=1164611996]
+offset_left = 112.0
+offset_top = 328.0
+offset_right = 640.0
+offset_bottom = 360.0
+color = Color(0.641934, 0.641934, 0.641934, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1809382255]
+position = Vector2(376, 344)
+shape = SubResource("RectangleShape2D_gmb2m")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D2" unique_id=1011634956]
+position = Vector2(56.246403, 344.0634)
+rotation = -1.5707964
+scale = Vector2(0.12698108, 114.11245)
+texture = SubResource("GradientTexture1D_myf4l")
+
+[node name="Pingvins1" type="Sprite2D" parent="." unique_id=1273327492]
+z_index = -5
+position = Vector2(328, 88)
+scale = Vector2(9.5, 9.5)
+texture = ExtResource("5_gmb2m")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

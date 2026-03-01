@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://0gixl7x1ipsc"]
+
+[ext_resource type="FontFile" uid="uid://ckucsy08evrdd" path="res://Minecraft.ttf" id="1_xhqma"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_g1j0e"]
+font = ExtResource("1_xhqma")
+font_size = 24
+outline_size = 2
+outline_color = Color(0, 0, 0, 1)
+
+[node name="CashLoss" type="Label" unique_id=329521529]
+modulate = Color(0.90505505, 0.25304222, 0, 1)
+offset_right = 112.0
+offset_bottom = 45.0
+text = "0$"
+label_settings = SubResource("LabelSettings_g1j0e")
+horizontal_alignment = 1
+vertical_alignment = 1

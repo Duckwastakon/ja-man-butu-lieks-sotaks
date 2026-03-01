@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://b38ul2mcie3f3"]
+
+[ext_resource type="Script" uid="uid://cucej26iafsdn" path="res://blow_darts.gd" id="1_00nwc"]
+[ext_resource type="Texture2D" uid="uid://dl0qa16665bmr" path="res://Blocks/mute.png" id="2_4t45a"]
+[ext_resource type="AudioStream" uid="uid://chn112rb8j147" path="res://Blocks/blowdart.wav" id="3_lm5r3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4t45a"]
+size = Vector2(32, 32)
+
+[node name="BlowDarts" type="CharacterBody2D" unique_id=1806362700]
+script = ExtResource("1_00nwc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=98452156]
+shape = SubResource("RectangleShape2D_4t45a")
+
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=571162570]
+target_position = Vector2(200, 0)
+
+[node name="Mute" type="Sprite2D" parent="." unique_id=10958883]
+position = Vector2(-4.7683716e-07, 4.7683716e-07)
+scale = Vector2(2, 2)
+texture = ExtResource("2_4t45a")
+hframes = 2
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=2071956408]
+stream = ExtResource("3_lm5r3")
+volume_db = -20.0

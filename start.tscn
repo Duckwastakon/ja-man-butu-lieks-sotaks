@@ -1,0 +1,226 @@
+[gd_scene format=3 uid="uid://b2jrrpe5pke2x"]
+
+[ext_resource type="Script" uid="uid://vqfox8q03lt5" path="res://start.gd" id="1_qn1rc"]
+[ext_resource type="Texture2D" uid="uid://bxwcqqmh808g2" path="res://ItemSprites/fons_papild.png" id="2_qn1rc"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_1svla"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ots34"]
+font_size = 48
+
+[sub_resource type="Animation" id="Animation_ots34"]
+resource_name = "A"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Main:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -368)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("HowToPlay:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 360), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_qn1rc"]
+resource_name = "B"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HowToPlay:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 360)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Main:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, -368), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_1n0d2"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Main:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("HowToPlay:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 360)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_y5hus"]
+_data = {
+&"A": SubResource("Animation_ots34"),
+&"B": SubResource("Animation_qn1rc"),
+&"RESET": SubResource("Animation_1n0d2")
+}
+
+[node name="Start" type="Control" unique_id=466460280]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_qn1rc")
+
+[node name="FonsPapild" type="Sprite2D" parent="." unique_id=216837107]
+position = Vector2(320, 184)
+scale = Vector2(1.1624999, 1.1624999)
+texture = ExtResource("2_qn1rc")
+
+[node name="Main" type="Control" parent="." unique_id=1860839011]
+anchors_preset = 0
+offset_right = 640.0
+offset_bottom = 368.0
+mouse_filter = 2
+
+[node name="Controlls" type="Button" parent="Main" unique_id=839494881]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 256.0
+offset_right = 448.0
+offset_bottom = 288.0
+
+[node name="Label" type="Label" parent="Main/Controlls" unique_id=470141207]
+layout_mode = 0
+offset_right = 256.0
+offset_bottom = 32.0
+mouse_filter = 1
+text = "How to play"
+label_settings = SubResource("LabelSettings_1svla")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Play" type="Button" parent="Main" unique_id=1255580926]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 176.0
+offset_right = 448.0
+offset_bottom = 208.0
+
+[node name="Label2" type="Label" parent="Main/Play" unique_id=1704318210]
+layout_mode = 0
+offset_right = 256.0
+offset_bottom = 32.0
+mouse_filter = 1
+text = "Play"
+label_settings = SubResource("LabelSettings_1svla")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Tutorial" type="Button" parent="Main" unique_id=50648047]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 216.0
+offset_right = 448.0
+offset_bottom = 248.0
+
+[node name="Label2" type="Label" parent="Main/Tutorial" unique_id=1495719116]
+layout_mode = 0
+offset_right = 256.0
+offset_bottom = 32.0
+mouse_filter = 1
+text = "Tutorial"
+label_settings = SubResource("LabelSettings_1svla")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GameName" type="Label" parent="Main" unique_id=692106234]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 32.0
+offset_right = 592.0
+offset_bottom = 160.0
+text = "Ja man būtu
+lieks sotaks"
+label_settings = SubResource("LabelSettings_ots34")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_trim_flags = 128
+
+[node name="HowToPlay" type="Control" parent="." unique_id=1981174564]
+anchors_preset = 0
+offset_top = 360.0
+offset_right = 640.0
+offset_bottom = 720.0
+mouse_filter = 2
+
+[node name="Back" type="Button" parent="HowToPlay" unique_id=952156863]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 248.0
+offset_right = 384.0
+offset_bottom = 280.0
+
+[node name="Label" type="Label" parent="HowToPlay/Back" unique_id=327455615]
+layout_mode = 0
+offset_right = 128.0
+offset_bottom = 32.0
+text = "Go back"
+label_settings = SubResource("LabelSettings_1svla")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="HowToPlay" unique_id=1632442634]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 88.0
+offset_right = 512.0
+offset_bottom = 216.0
+text = "A,D - move left/right
+Space - Jump
+E - Buy
+Left Click - swing shovel"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1971553312]
+libraries/ = SubResource("AnimationLibrary_y5hus")
+
+[connection signal="button_down" from="Main/Controlls" to="." method="_on_controlls_button_down"]
+[connection signal="button_down" from="Main/Play" to="." method="_on_play_button_down"]
+[connection signal="button_down" from="Main/Tutorial" to="." method="_on_tutorial_button_down"]
+[connection signal="button_down" from="HowToPlay/Back" to="." method="_on_back_button_down"]

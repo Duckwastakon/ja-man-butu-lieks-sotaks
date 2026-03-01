@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://wpjy2f10ypy2"]
+
+[sub_resource type="Curve" id="Curve_8e01e"]
+_data = [Vector2(0.12711865, 1), 0.0, 0.0, 0, 0, Vector2(0.83898306, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[node name="JumpPart" type="CPUParticles2D" unique_id=989016783]
+z_index = 99
+emitting = false
+amount = 32
+lifetime = 0.8
+one_shot = true
+explosiveness = 1.0
+randomness = 1.0
+emission_shape = 3
+emission_rect_extents = Vector2(16, 1)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 50.0
+angular_velocity_min = -45.0
+angular_velocity_max = 45.0
+damping_min = 5.0
+damping_max = 10.0
+scale_amount_min = 3.0
+scale_amount_max = 8.0
+scale_amount_curve = SubResource("Curve_8e01e")

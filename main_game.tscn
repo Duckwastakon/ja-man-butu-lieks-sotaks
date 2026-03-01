@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://dj364wq0nlclm"]
+
+[ext_resource type="Script" uid="uid://bx1123edjlool" path="res://main_game.gd" id="1_1oj5k"]
+[ext_resource type="Texture2D" uid="uid://b0p2e04vt7sh6" path="res://Blocks/fons.png" id="2_yx7mw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yx7mw"]
+size = Vector2(64, 1490)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ykeeq"]
+size = Vector2(2652, 114)
+
+[node name="MainGame" type="Node2D" unique_id=446142011]
+script = ExtResource("1_1oj5k")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=375292758]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=617469283]
+position = Vector2(-32, 736)
+shape = SubResource("RectangleShape2D_yx7mw")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=1163279376]
+position = Vector2(2592, 720)
+shape = SubResource("RectangleShape2D_yx7mw")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=1140288428]
+position = Vector2(1276, -55)
+shape = SubResource("RectangleShape2D_ykeeq")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D" unique_id=1512927251]
+position = Vector2(1298, 1488)
+shape = SubResource("RectangleShape2D_ykeeq")
+
+[node name="Fons" type="Sprite2D" parent="." unique_id=1634026014]
+position = Vector2(1280, 716)
+scale = Vector2(3.9999998, 4.475)
+texture = ExtResource("2_yx7mw")

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://d0ur2tjs1tl1o"]
+
+[ext_resource type="Script" uid="uid://bqx4p1i40djr6" path="res://Gravity.gd" id="1_8ryga"]
+[ext_resource type="Texture2D" uid="uid://jgew0rcv3d6k" path="res://ItemSprites/spike1.png" id="2_7k7bx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pe76i"]
+size = Vector2(16, 16)
+
+[node name="Spike" type="CharacterBody2D" unique_id=1875838969]
+script = ExtResource("1_8ryga")
+
+[node name="Spike1" type="Sprite2D" parent="." unique_id=1848976023]
+texture = ExtResource("2_7k7bx")
+
+[node name="Spike" type="Area2D" parent="." unique_id=1028735544]
+collision_layer = 4
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Spike" unique_id=2121545571]
+shape = SubResource("RectangleShape2D_pe76i")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=220995231]
+scale = Vector2(0.7, 1)
+shape = SubResource("RectangleShape2D_pe76i")

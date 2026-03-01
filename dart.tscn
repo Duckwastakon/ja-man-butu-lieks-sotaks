@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://8ajl8fhl5rdw"]
+
+[ext_resource type="Script" uid="uid://yx86x20cgmjt" path="res://dart.gd" id="1_oncxt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_juip1"]
+size = Vector2(16, 8)
+
+[node name="Dart" type="CharacterBody2D" unique_id=553000761]
+script = ExtResource("1_oncxt")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=70151738]
+offset_left = -8.0
+offset_top = -4.0
+offset_right = 8.0
+offset_bottom = 4.0
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1764653314]
+collision_layer = 4
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2019345243]
+shape = SubResource("RectangleShape2D_juip1")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=971690144]
+scale = Vector2(0.8, 0.8)
+shape = SubResource("RectangleShape2D_juip1")

@@ -1,0 +1,483 @@
+[gd_scene format=3 uid="uid://6xrduqei8ka0"]
+
+[ext_resource type="PackedScene" uid="uid://b7g8het5ptpm2" path="res://random_block.tscn" id="1_ie0mh"]
+[ext_resource type="PackedScene" uid="uid://bwyqbf65272fl" path="res://mouse.tscn" id="2_acimj"]
+[ext_resource type="PackedScene" uid="uid://b38ul2mcie3f3" path="res://blow_darts.tscn" id="3_acimj"]
+
+[node name="Node2D" type="Node2D" unique_id=959738307]
+
+[node name="Node2D" type="Node2D" parent="." unique_id=233051932]
+
+[node name="RandomBlock" parent="Node2D" unique_id=15789624 instance=ExtResource("1_ie0mh")]
+position = Vector2(16, 336)
+
+[node name="RandomBlock2" parent="Node2D" unique_id=648743335 instance=ExtResource("1_ie0mh")]
+position = Vector2(48, 336)
+
+[node name="RandomBlock3" parent="Node2D" unique_id=1495820829 instance=ExtResource("1_ie0mh")]
+position = Vector2(80, 336)
+
+[node name="RandomBlock4" parent="Node2D" unique_id=1631741839 instance=ExtResource("1_ie0mh")]
+position = Vector2(112, 336)
+
+[node name="RandomBlock5" parent="Node2D" unique_id=441243485 instance=ExtResource("1_ie0mh")]
+position = Vector2(144, 336)
+
+[node name="RandomBlock6" parent="Node2D" unique_id=2116905870 instance=ExtResource("1_ie0mh")]
+position = Vector2(176, 336)
+
+[node name="RandomBlock7" parent="Node2D" unique_id=1181405535 instance=ExtResource("1_ie0mh")]
+position = Vector2(208, 336)
+
+[node name="RandomBlock8" parent="Node2D" unique_id=1980377724 instance=ExtResource("1_ie0mh")]
+position = Vector2(240, 336)
+
+[node name="RandomBlock9" parent="Node2D" unique_id=252267893 instance=ExtResource("1_ie0mh")]
+position = Vector2(272, 336)
+
+[node name="RandomBlock10" parent="Node2D" unique_id=666207381 instance=ExtResource("1_ie0mh")]
+position = Vector2(304, 336)
+
+[node name="RandomBlock11" parent="Node2D" unique_id=606596652 instance=ExtResource("1_ie0mh")]
+position = Vector2(336, 336)
+
+[node name="RandomBlock12" parent="Node2D" unique_id=1691277669 instance=ExtResource("1_ie0mh")]
+position = Vector2(368, 336)
+
+[node name="RandomBlock13" parent="Node2D" unique_id=252529535 instance=ExtResource("1_ie0mh")]
+position = Vector2(400, 336)
+
+[node name="RandomBlock14" parent="Node2D" unique_id=1757361874 instance=ExtResource("1_ie0mh")]
+position = Vector2(432, 336)
+
+[node name="RandomBlock15" parent="Node2D" unique_id=1022652884 instance=ExtResource("1_ie0mh")]
+position = Vector2(464, 336)
+
+[node name="RandomBlock16" parent="Node2D" unique_id=1904926300 instance=ExtResource("1_ie0mh")]
+position = Vector2(496, 336)
+
+[node name="RandomBlock17" parent="Node2D" unique_id=1384643780 instance=ExtResource("1_ie0mh")]
+position = Vector2(528, 336)
+
+[node name="RandomBlock18" parent="Node2D" unique_id=497457480 instance=ExtResource("1_ie0mh")]
+position = Vector2(560, 336)
+
+[node name="RandomBlock19" parent="Node2D" unique_id=510192057 instance=ExtResource("1_ie0mh")]
+position = Vector2(592, 336)
+
+[node name="RandomBlock20" parent="Node2D" unique_id=1951086377 instance=ExtResource("1_ie0mh")]
+position = Vector2(624, 336)
+
+[node name="RandomBlock21" parent="Node2D" unique_id=1574548589 instance=ExtResource("1_ie0mh")]
+position = Vector2(16, 304)
+
+[node name="RandomBlock22" parent="Node2D" unique_id=824829092 instance=ExtResource("1_ie0mh")]
+position = Vector2(48, 304)
+
+[node name="RandomBlock23" parent="Node2D" unique_id=699994610 instance=ExtResource("1_ie0mh")]
+position = Vector2(80, 304)
+
+[node name="RandomBlock24" parent="Node2D" unique_id=886693407 instance=ExtResource("1_ie0mh")]
+position = Vector2(112, 304)
+
+[node name="RandomBlock25" parent="Node2D" unique_id=1453435438 instance=ExtResource("1_ie0mh")]
+position = Vector2(144, 304)
+
+[node name="RandomBlock26" parent="Node2D" unique_id=1756120920 instance=ExtResource("1_ie0mh")]
+position = Vector2(176, 304)
+
+[node name="RandomBlock27" parent="Node2D" unique_id=1639777241 instance=ExtResource("1_ie0mh")]
+position = Vector2(208, 304)
+
+[node name="RandomBlock28" parent="Node2D" unique_id=117784243 instance=ExtResource("1_ie0mh")]
+position = Vector2(240, 304)
+
+[node name="RandomBlock29" parent="Node2D" unique_id=111745393 instance=ExtResource("1_ie0mh")]
+position = Vector2(272, 304)
+
+[node name="RandomBlock30" parent="Node2D" unique_id=946654608 instance=ExtResource("1_ie0mh")]
+position = Vector2(304, 304)
+
+[node name="RandomBlock31" parent="Node2D" unique_id=1671958941 instance=ExtResource("1_ie0mh")]
+position = Vector2(336, 304)
+
+[node name="RandomBlock32" parent="Node2D" unique_id=1509967513 instance=ExtResource("1_ie0mh")]
+position = Vector2(368, 304)
+
+[node name="RandomBlock33" parent="Node2D" unique_id=1089216216 instance=ExtResource("1_ie0mh")]
+position = Vector2(400, 304)
+
+[node name="RandomBlock34" parent="Node2D" unique_id=128491442 instance=ExtResource("1_ie0mh")]
+position = Vector2(432, 304)
+
+[node name="RandomBlock35" parent="Node2D" unique_id=2068191053 instance=ExtResource("1_ie0mh")]
+position = Vector2(464, 304)
+
+[node name="RandomBlock36" parent="Node2D" unique_id=845887903 instance=ExtResource("1_ie0mh")]
+position = Vector2(496, 304)
+
+[node name="RandomBlock37" parent="Node2D" unique_id=407140158 instance=ExtResource("1_ie0mh")]
+position = Vector2(528, 304)
+
+[node name="RandomBlock38" parent="Node2D" unique_id=472690246 instance=ExtResource("1_ie0mh")]
+position = Vector2(560, 304)
+
+[node name="RandomBlock39" parent="Node2D" unique_id=996353273 instance=ExtResource("1_ie0mh")]
+position = Vector2(592, 304)
+
+[node name="RandomBlock40" parent="Node2D" unique_id=705928720 instance=ExtResource("1_ie0mh")]
+position = Vector2(624, 304)
+
+[node name="RandomBlock81" parent="Node2D" unique_id=850083640 instance=ExtResource("1_ie0mh")]
+position = Vector2(16, 272)
+
+[node name="RandomBlock82" parent="Node2D" unique_id=1942259923 instance=ExtResource("1_ie0mh")]
+position = Vector2(48, 272)
+
+[node name="RandomBlock83" parent="Node2D" unique_id=2026752224 instance=ExtResource("1_ie0mh")]
+position = Vector2(80, 272)
+
+[node name="RandomBlock84" parent="Node2D" unique_id=351447689 instance=ExtResource("1_ie0mh")]
+position = Vector2(112, 272)
+
+[node name="RandomBlock85" parent="Node2D" unique_id=1543114924 instance=ExtResource("1_ie0mh")]
+position = Vector2(144, 272)
+
+[node name="RandomBlock86" parent="Node2D" unique_id=300929705 instance=ExtResource("1_ie0mh")]
+position = Vector2(176, 272)
+
+[node name="RandomBlock87" parent="Node2D" unique_id=1077242124 instance=ExtResource("1_ie0mh")]
+position = Vector2(208, 272)
+
+[node name="RandomBlock88" parent="Node2D" unique_id=2019672735 instance=ExtResource("1_ie0mh")]
+position = Vector2(240, 272)
+
+[node name="RandomBlock89" parent="Node2D" unique_id=1657582997 instance=ExtResource("1_ie0mh")]
+position = Vector2(272, 272)
+
+[node name="RandomBlock90" parent="Node2D" unique_id=1007121716 instance=ExtResource("1_ie0mh")]
+position = Vector2(304, 272)
+
+[node name="RandomBlock91" parent="Node2D" unique_id=2007694683 instance=ExtResource("1_ie0mh")]
+position = Vector2(336, 272)
+
+[node name="RandomBlock92" parent="Node2D" unique_id=1810727884 instance=ExtResource("1_ie0mh")]
+position = Vector2(368, 272)
+
+[node name="RandomBlock93" parent="Node2D" unique_id=514115819 instance=ExtResource("1_ie0mh")]
+position = Vector2(400, 272)
+
+[node name="RandomBlock94" parent="Node2D" unique_id=1913300407 instance=ExtResource("1_ie0mh")]
+position = Vector2(432, 272)
+
+[node name="RandomBlock95" parent="Node2D" unique_id=982474413 instance=ExtResource("1_ie0mh")]
+position = Vector2(464, 272)
+
+[node name="RandomBlock96" parent="Node2D" unique_id=345027242 instance=ExtResource("1_ie0mh")]
+position = Vector2(496, 272)
+
+[node name="RandomBlock97" parent="Node2D" unique_id=257477984 instance=ExtResource("1_ie0mh")]
+position = Vector2(528, 272)
+
+[node name="RandomBlock98" parent="Node2D" unique_id=461664399 instance=ExtResource("1_ie0mh")]
+position = Vector2(560, 272)
+
+[node name="RandomBlock99" parent="Node2D" unique_id=821941986 instance=ExtResource("1_ie0mh")]
+position = Vector2(592, 272)
+
+[node name="RandomBlock100" parent="Node2D" unique_id=695961176 instance=ExtResource("1_ie0mh")]
+position = Vector2(624, 272)
+
+[node name="RandomBlock104" parent="Node2D" unique_id=185341979 instance=ExtResource("1_ie0mh")]
+position = Vector2(112, 240)
+
+[node name="RandomBlock105" parent="Node2D" unique_id=2009122545 instance=ExtResource("1_ie0mh")]
+position = Vector2(144, 240)
+
+[node name="RandomBlock106" parent="Node2D" unique_id=2089944239 instance=ExtResource("1_ie0mh")]
+position = Vector2(176, 240)
+
+[node name="RandomBlock107" parent="Node2D" unique_id=1355628916 instance=ExtResource("1_ie0mh")]
+position = Vector2(208, 240)
+
+[node name="RandomBlock108" parent="Node2D" unique_id=1656723841 instance=ExtResource("1_ie0mh")]
+position = Vector2(240, 240)
+
+[node name="RandomBlock109" parent="Node2D" unique_id=280196666 instance=ExtResource("1_ie0mh")]
+position = Vector2(272, 240)
+
+[node name="RandomBlock110" parent="Node2D" unique_id=90669500 instance=ExtResource("1_ie0mh")]
+position = Vector2(304, 240)
+
+[node name="RandomBlock111" parent="Node2D" unique_id=1530618892 instance=ExtResource("1_ie0mh")]
+position = Vector2(336, 240)
+
+[node name="RandomBlock112" parent="Node2D" unique_id=142591567 instance=ExtResource("1_ie0mh")]
+position = Vector2(368, 240)
+
+[node name="RandomBlock113" parent="Node2D" unique_id=808531783 instance=ExtResource("1_ie0mh")]
+position = Vector2(400, 240)
+
+[node name="RandomBlock114" parent="Node2D" unique_id=406442322 instance=ExtResource("1_ie0mh")]
+position = Vector2(432, 240)
+
+[node name="RandomBlock115" parent="Node2D" unique_id=117819258 instance=ExtResource("1_ie0mh")]
+position = Vector2(464, 240)
+
+[node name="RandomBlock116" parent="Node2D" unique_id=554843660 instance=ExtResource("1_ie0mh")]
+position = Vector2(496, 240)
+
+[node name="RandomBlock117" parent="Node2D" unique_id=313027863 instance=ExtResource("1_ie0mh")]
+position = Vector2(528, 240)
+
+[node name="RandomBlock121" parent="Node2D" unique_id=181173127 instance=ExtResource("1_ie0mh")]
+position = Vector2(16, 112)
+
+[node name="RandomBlock122" parent="Node2D" unique_id=1780921215 instance=ExtResource("1_ie0mh")]
+position = Vector2(48, 112)
+
+[node name="RandomBlock123" parent="Node2D" unique_id=1109182791 instance=ExtResource("1_ie0mh")]
+position = Vector2(80, 112)
+
+[node name="RandomBlock132" parent="Node2D" unique_id=864231961 instance=ExtResource("1_ie0mh")]
+position = Vector2(16, 144)
+
+[node name="RandomBlock152" parent="Node2D" unique_id=615948610 instance=ExtResource("1_ie0mh")]
+position = Vector2(48, 144)
+
+[node name="RandomBlock161" parent="Node2D" unique_id=825430088 instance=ExtResource("1_ie0mh")]
+position = Vector2(80, 144)
+
+[node name="RandomBlock124" parent="Node2D" unique_id=1202170158 instance=ExtResource("1_ie0mh")]
+position = Vector2(336, 112)
+
+[node name="RandomBlock125" parent="Node2D" unique_id=280601336 instance=ExtResource("1_ie0mh")]
+position = Vector2(368, 112)
+
+[node name="RandomBlock126" parent="Node2D" unique_id=541404801 instance=ExtResource("1_ie0mh")]
+position = Vector2(272, 208)
+
+[node name="RandomBlock127" parent="Node2D" unique_id=312736213 instance=ExtResource("1_ie0mh")]
+position = Vector2(304, 208)
+
+[node name="RandomBlock128" parent="Node2D" unique_id=267223635 instance=ExtResource("1_ie0mh")]
+position = Vector2(336, 208)
+
+[node name="RandomBlock133" parent="Node2D" unique_id=811008208 instance=ExtResource("1_ie0mh")]
+position = Vector2(400, 112)
+
+[node name="RandomBlock134" parent="Node2D" unique_id=1673534426 instance=ExtResource("1_ie0mh")]
+position = Vector2(432, 112)
+
+[node name="RandomBlock135" parent="Node2D" unique_id=1092793319 instance=ExtResource("1_ie0mh")]
+position = Vector2(464, 112)
+
+[node name="RandomBlock168" parent="Node2D" unique_id=1365559526 instance=ExtResource("1_ie0mh")]
+position = Vector2(400, 144)
+
+[node name="RandomBlock169" parent="Node2D" unique_id=799500235 instance=ExtResource("1_ie0mh")]
+position = Vector2(432, 144)
+
+[node name="RandomBlock170" parent="Node2D" unique_id=2024045854 instance=ExtResource("1_ie0mh")]
+position = Vector2(464, 144)
+
+[node name="RandomBlock136" parent="Node2D" unique_id=1196758581 instance=ExtResource("1_ie0mh")]
+position = Vector2(496, 112)
+
+[node name="RandomBlock137" parent="Node2D" unique_id=1257891804 instance=ExtResource("1_ie0mh")]
+position = Vector2(528, 112)
+
+[node name="RandomBlock138" parent="Node2D" unique_id=1615936722 instance=ExtResource("1_ie0mh")]
+position = Vector2(560, 112)
+
+[node name="RandomBlock139" parent="Node2D" unique_id=1355511160 instance=ExtResource("1_ie0mh")]
+position = Vector2(592, 112)
+
+[node name="RandomBlock140" parent="Node2D" unique_id=1948265133 instance=ExtResource("1_ie0mh")]
+position = Vector2(624, 112)
+
+[node name="RandomBlock162" parent="Node2D" unique_id=1882370976 instance=ExtResource("1_ie0mh")]
+position = Vector2(496, 144)
+
+[node name="RandomBlock163" parent="Node2D" unique_id=1624868994 instance=ExtResource("1_ie0mh")]
+position = Vector2(528, 144)
+
+[node name="RandomBlock164" parent="Node2D" unique_id=1818177529 instance=ExtResource("1_ie0mh")]
+position = Vector2(560, 144)
+
+[node name="RandomBlock165" parent="Node2D" unique_id=16340775 instance=ExtResource("1_ie0mh")]
+position = Vector2(592, 144)
+
+[node name="RandomBlock166" parent="Node2D" unique_id=1082888812 instance=ExtResource("1_ie0mh")]
+position = Vector2(624, 144)
+
+[node name="RandomBlock141" parent="Node2D" unique_id=1771977104 instance=ExtResource("1_ie0mh")]
+position = Vector2(16, 80)
+
+[node name="RandomBlock142" parent="Node2D" unique_id=2128401975 instance=ExtResource("1_ie0mh")]
+position = Vector2(48, 80)
+
+[node name="RandomBlock143" parent="Node2D" unique_id=1559009245 instance=ExtResource("1_ie0mh")]
+position = Vector2(80, 80)
+
+[node name="RandomBlock129" parent="Node2D" unique_id=906363709 instance=ExtResource("1_ie0mh")]
+position = Vector2(112, 112)
+
+[node name="RandomBlock130" parent="Node2D" unique_id=151252514 instance=ExtResource("1_ie0mh")]
+position = Vector2(176, 48)
+
+[node name="RandomBlock131" parent="Node2D" unique_id=1678935435 instance=ExtResource("1_ie0mh")]
+position = Vector2(208, 48)
+
+[node name="RandomBlock149" parent="Node2D" unique_id=981608789 instance=ExtResource("1_ie0mh")]
+position = Vector2(112, 80)
+
+[node name="RandomBlock150" parent="Node2D" unique_id=1830945458 instance=ExtResource("1_ie0mh")]
+position = Vector2(144, 80)
+
+[node name="RandomBlock151" parent="Node2D" unique_id=210259068 instance=ExtResource("1_ie0mh")]
+position = Vector2(176, 80)
+
+[node name="RandomBlock144" parent="Node2D" unique_id=223536485 instance=ExtResource("1_ie0mh")]
+position = Vector2(336, 80)
+
+[node name="RandomBlock145" parent="Node2D" unique_id=490995466 instance=ExtResource("1_ie0mh")]
+position = Vector2(368, 80)
+
+[node name="RandomBlock146" parent="Node2D" unique_id=1969298258 instance=ExtResource("1_ie0mh")]
+position = Vector2(272, 176)
+
+[node name="RandomBlock147" parent="Node2D" unique_id=591950181 instance=ExtResource("1_ie0mh")]
+position = Vector2(208, 208)
+
+[node name="RandomBlock148" parent="Node2D" unique_id=1925950089 instance=ExtResource("1_ie0mh")]
+position = Vector2(240, 208)
+
+[node name="RandomBlock153" parent="Node2D" unique_id=2122626127 instance=ExtResource("1_ie0mh")]
+position = Vector2(400, 80)
+
+[node name="RandomBlock154" parent="Node2D" unique_id=737910137 instance=ExtResource("1_ie0mh")]
+position = Vector2(432, 80)
+
+[node name="RandomBlock155" parent="Node2D" unique_id=1776568250 instance=ExtResource("1_ie0mh")]
+position = Vector2(464, 80)
+
+[node name="RandomBlock156" parent="Node2D" unique_id=1117776004 instance=ExtResource("1_ie0mh")]
+position = Vector2(496, 80)
+
+[node name="RandomBlock157" parent="Node2D" unique_id=1744414584 instance=ExtResource("1_ie0mh")]
+position = Vector2(528, 80)
+
+[node name="RandomBlock158" parent="Node2D" unique_id=520280046 instance=ExtResource("1_ie0mh")]
+position = Vector2(560, 80)
+
+[node name="RandomBlock159" parent="Node2D" unique_id=1540065810 instance=ExtResource("1_ie0mh")]
+position = Vector2(592, 80)
+
+[node name="RandomBlock160" parent="Node2D" unique_id=571066791 instance=ExtResource("1_ie0mh")]
+position = Vector2(624, 80)
+
+[node name="RandomBlock41" parent="Node2D" unique_id=1647417545 instance=ExtResource("1_ie0mh")]
+position = Vector2(16, 48)
+
+[node name="RandomBlock42" parent="Node2D" unique_id=287322054 instance=ExtResource("1_ie0mh")]
+position = Vector2(48, 48)
+
+[node name="RandomBlock43" parent="Node2D" unique_id=560533090 instance=ExtResource("1_ie0mh")]
+position = Vector2(80, 48)
+
+[node name="RandomBlock44" parent="Node2D" unique_id=1017811786 instance=ExtResource("1_ie0mh")]
+position = Vector2(112, 48)
+
+[node name="RandomBlock45" parent="Node2D" unique_id=1192290249 instance=ExtResource("1_ie0mh")]
+position = Vector2(144, 48)
+
+[node name="RandomBlock46" parent="Node2D" unique_id=1693690591 instance=ExtResource("1_ie0mh")]
+position = Vector2(272, 144)
+
+[node name="RandomBlock47" parent="Node2D" unique_id=858481630 instance=ExtResource("1_ie0mh")]
+position = Vector2(208, 176)
+
+[node name="RandomBlock48" parent="Node2D" unique_id=837757069 instance=ExtResource("1_ie0mh")]
+position = Vector2(240, 176)
+
+[node name="RandomBlock53" parent="Node2D" unique_id=1779003720 instance=ExtResource("1_ie0mh")]
+position = Vector2(400, 48)
+
+[node name="RandomBlock54" parent="Node2D" unique_id=59502054 instance=ExtResource("1_ie0mh")]
+position = Vector2(432, 48)
+
+[node name="RandomBlock55" parent="Node2D" unique_id=933909281 instance=ExtResource("1_ie0mh")]
+position = Vector2(464, 48)
+
+[node name="RandomBlock56" parent="Node2D" unique_id=1989835344 instance=ExtResource("1_ie0mh")]
+position = Vector2(496, 48)
+
+[node name="RandomBlock57" parent="Node2D" unique_id=1271478891 instance=ExtResource("1_ie0mh")]
+position = Vector2(528, 48)
+
+[node name="RandomBlock58" parent="Node2D" unique_id=1281373252 instance=ExtResource("1_ie0mh")]
+position = Vector2(560, 48)
+
+[node name="RandomBlock59" parent="Node2D" unique_id=1194053052 instance=ExtResource("1_ie0mh")]
+position = Vector2(592, 48)
+
+[node name="RandomBlock60" parent="Node2D" unique_id=1327144429 instance=ExtResource("1_ie0mh")]
+position = Vector2(624, 48)
+
+[node name="RandomBlock61" parent="Node2D" unique_id=347999024 instance=ExtResource("1_ie0mh")]
+position = Vector2(16, 16)
+
+[node name="RandomBlock62" parent="Node2D" unique_id=26357916 instance=ExtResource("1_ie0mh")]
+position = Vector2(48, 16)
+
+[node name="RandomBlock63" parent="Node2D" unique_id=171151062 instance=ExtResource("1_ie0mh")]
+position = Vector2(80, 16)
+
+[node name="RandomBlock64" parent="Node2D" unique_id=434564553 instance=ExtResource("1_ie0mh")]
+position = Vector2(112, 16)
+
+[node name="RandomBlock65" parent="Node2D" unique_id=1844641306 instance=ExtResource("1_ie0mh")]
+position = Vector2(144, 16)
+
+[node name="RandomBlock66" parent="Node2D" unique_id=1098475368 instance=ExtResource("1_ie0mh")]
+position = Vector2(176, 16)
+
+[node name="RandomBlock67" parent="Node2D" unique_id=1246738719 instance=ExtResource("1_ie0mh")]
+position = Vector2(208, 16)
+
+[node name="RandomBlock68" parent="Node2D" unique_id=1351119755 instance=ExtResource("1_ie0mh")]
+position = Vector2(240, 16)
+
+[node name="RandomBlock73" parent="Node2D" unique_id=1851654207 instance=ExtResource("1_ie0mh")]
+position = Vector2(400, 16)
+
+[node name="RandomBlock74" parent="Node2D" unique_id=290648172 instance=ExtResource("1_ie0mh")]
+position = Vector2(432, 16)
+
+[node name="RandomBlock75" parent="Node2D" unique_id=1220142739 instance=ExtResource("1_ie0mh")]
+position = Vector2(464, 16)
+
+[node name="RandomBlock76" parent="Node2D" unique_id=1542261846 instance=ExtResource("1_ie0mh")]
+position = Vector2(496, 16)
+
+[node name="RandomBlock77" parent="Node2D" unique_id=696796515 instance=ExtResource("1_ie0mh")]
+position = Vector2(528, 16)
+
+[node name="RandomBlock78" parent="Node2D" unique_id=1930168600 instance=ExtResource("1_ie0mh")]
+position = Vector2(560, 16)
+
+[node name="RandomBlock79" parent="Node2D" unique_id=311663746 instance=ExtResource("1_ie0mh")]
+position = Vector2(592, 16)
+
+[node name="RandomBlock80" parent="Node2D" unique_id=1562241588 instance=ExtResource("1_ie0mh")]
+position = Vector2(624, 16)
+
+[node name="Mouse" parent="Node2D" unique_id=1553160877 instance=ExtResource("2_acimj")]
+position = Vector2(568, 248)
+
+[node name="Mouse2" parent="Node2D" unique_id=1642919609 instance=ExtResource("2_acimj")]
+position = Vector2(80, 248)
+
+[node name="BlowDarts" parent="." unique_id=1806362700 instance=ExtResource("3_acimj")]
+position = Vector2(368, 208)

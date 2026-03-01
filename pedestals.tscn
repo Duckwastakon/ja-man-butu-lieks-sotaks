@@ -1,0 +1,180 @@
+[gd_scene format=3 uid="uid://jf515c6qbh4p"]
+
+[ext_resource type="Script" uid="uid://crf00nqyov5s1" path="res://pedestals.gd" id="1_3b3ls"]
+[ext_resource type="Texture2D" uid="uid://wnlmob88ugh1" path="res://ItemSprites/dumbbell.png" id="2_jttup"]
+[ext_resource type="FontFile" uid="uid://bt7il01c8eygi" path="res://edunline.ttf" id="3_d5wfp"]
+[ext_resource type="Texture2D" uid="uid://f87rbxs645ni" path="res://ItemSprites/Pedestal.png" id="3_df0n4"]
+[ext_resource type="Texture2D" uid="uid://b320bc7art0b2" path="res://ItemSprites/coffee.png" id="3_otk2y"]
+[ext_resource type="Texture2D" uid="uid://djubj6633kcxw" path="res://Blocks/svira_new.png" id="6_df0n4"]
+[ext_resource type="AudioStream" uid="uid://c4oecy86r8nx7" path="res://Blocks/buying.mp3" id="7_t8bgi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qc4wl"]
+size = Vector2(16, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e42ae"]
+size = Vector2(32, 32)
+
+[sub_resource type="Animation" id="Animation_df0n4"]
+resource_name = "Flip"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SviraNew:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 1, 0]
+}
+
+[sub_resource type="Animation" id="Animation_t8bgi"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SviraNew:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_11mjk"]
+_data = {
+&"Flip": SubResource("Animation_df0n4"),
+&"RESET": SubResource("Animation_t8bgi")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_e42ae"]
+font = ExtResource("3_d5wfp")
+font_size = 12
+font_color = Color(0, 0, 0, 1)
+
+[node name="Pedestals" type="Node2D" unique_id=1892599185]
+script = ExtResource("1_3b3ls")
+
+[node name="Pedestal1" type="Area2D" parent="." unique_id=641263832]
+collision_layer = 8
+collision_mask = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pedestal1" unique_id=1885111586]
+position = Vector2(0, -8)
+shape = SubResource("RectangleShape2D_qc4wl")
+
+[node name="Sprite1" type="Sprite2D" parent="Pedestal1" unique_id=1580483961]
+position = Vector2(0, -40)
+scale = Vector2(1, 0.99999994)
+texture = ExtResource("2_jttup")
+
+[node name="Pedestal" type="Sprite2D" parent="Pedestal1" unique_id=199176881]
+position = Vector2(-1.1920929e-07, -12)
+scale = Vector2(1.9999999, 1.5)
+texture = ExtResource("3_df0n4")
+
+[node name="Pedestal2" type="Area2D" parent="." unique_id=766929044]
+position = Vector2(-72, 0)
+collision_layer = 8
+collision_mask = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pedestal2" unique_id=913537016]
+position = Vector2(0, -8)
+shape = SubResource("RectangleShape2D_qc4wl")
+
+[node name="Sprite2" type="Sprite2D" parent="Pedestal2" unique_id=994839574]
+position = Vector2(-1.66893e-06, -40)
+scale = Vector2(1.0000002, 0.99999994)
+texture = ExtResource("3_otk2y")
+
+[node name="Pedestal2" type="Sprite2D" parent="Pedestal2" unique_id=1592834068]
+position = Vector2(4.172325e-06, -12)
+scale = Vector2(2.0000002, 1.5)
+texture = ExtResource("3_df0n4")
+
+[node name="Pedestal3" type="Area2D" parent="." unique_id=117410519]
+position = Vector2(72, 0)
+collision_layer = 8
+collision_mask = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pedestal3" unique_id=1226603879]
+position = Vector2(0, -8)
+shape = SubResource("RectangleShape2D_qc4wl")
+
+[node name="Sprite3" type="Sprite2D" parent="Pedestal3" unique_id=2005104081]
+position = Vector2(-1.66893e-06, -40)
+scale = Vector2(1.0000002, 0.99999994)
+texture = ExtResource("2_jttup")
+
+[node name="Pedestal2" type="Sprite2D" parent="Pedestal3" unique_id=47600408]
+position = Vector2(-3.9339066e-06, -12)
+scale = Vector2(1.9999999, 1.5)
+texture = ExtResource("3_df0n4")
+
+[node name="Lever" type="Area2D" parent="." unique_id=950425067]
+position = Vector2(120, -16)
+collision_layer = 8
+collision_mask = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Lever" unique_id=487558465]
+position = Vector2(16, 0)
+shape = SubResource("RectangleShape2D_e42ae")
+
+[node name="SviraNew" type="Sprite2D" parent="Lever" unique_id=439176956]
+z_index = 10
+position = Vector2(16, 0)
+scale = Vector2(2, 2)
+texture = ExtResource("6_df0n4")
+hframes = 3
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Lever" unique_id=1175203937]
+libraries/ = SubResource("AnimationLibrary_11mjk")
+
+[node name="Name" type="Label" parent="." unique_id=1778121026]
+visible = false
+offset_left = -128.0
+offset_top = -176.0
+offset_right = 128.0
+offset_bottom = -153.0
+text = "Energy"
+label_settings = SubResource("LabelSettings_e42ae")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Power" type="Label" parent="." unique_id=965661868]
+visible = false
+offset_left = -128.0
+offset_top = -152.0
+offset_right = 128.0
+offset_bottom = -88.0
+text = "+5 speed"
+label_settings = SubResource("LabelSettings_e42ae")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Price" type="Label" parent="." unique_id=195492651]
+visible = false
+offset_left = -128.0
+offset_top = -88.0
+offset_right = 128.0
+offset_bottom = -64.0
+text = "100$"
+label_settings = SubResource("LabelSettings_e42ae")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=925230277]
+stream = ExtResource("7_t8bgi")
+
+[connection signal="area_entered" from="Pedestal1" to="." method="_on_pedestal_1_area_entered"]
+[connection signal="area_exited" from="Pedestal1" to="." method="_on_pedestal_1_area_exited"]
+[connection signal="area_entered" from="Pedestal2" to="." method="_on_pedestal_2_area_entered"]
+[connection signal="area_exited" from="Pedestal2" to="." method="_on_pedestal_2_area_exited"]
+[connection signal="area_entered" from="Pedestal3" to="." method="_on_pedestal_3_area_entered"]
+[connection signal="area_exited" from="Pedestal3" to="." method="_on_pedestal_3_area_exited"]
+[connection signal="area_entered" from="Lever" to="." method="_on_lever_area_entered"]
+[connection signal="area_exited" from="Lever" to="." method="_on_lever_area_exited"]

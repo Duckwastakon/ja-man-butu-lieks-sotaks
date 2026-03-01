@@ -1,0 +1,302 @@
+[gd_scene format=3 uid="uid://dlkghlwdnbinb"]
+
+[ext_resource type="PackedScene" uid="uid://b7g8het5ptpm2" path="res://random_block.tscn" id="1_rrbon"]
+[ext_resource type="PackedScene" uid="uid://b38ul2mcie3f3" path="res://blow_darts.tscn" id="2_rrbon"]
+
+[node name="1" type="Node2D" unique_id=266741223]
+
+[node name="Generation" type="Node2D" parent="." unique_id=343292750]
+
+[node name="RandomBlock" parent="Generation" unique_id=15789624 instance=ExtResource("1_rrbon")]
+position = Vector2(16, 336)
+
+[node name="RandomBlock2" parent="Generation" unique_id=474525082 instance=ExtResource("1_rrbon")]
+position = Vector2(48, 336)
+
+[node name="RandomBlock3" parent="Generation" unique_id=1651005108 instance=ExtResource("1_rrbon")]
+position = Vector2(80, 336)
+
+[node name="RandomBlock4" parent="Generation" unique_id=1891283663 instance=ExtResource("1_rrbon")]
+position = Vector2(112, 336)
+
+[node name="RandomBlock19" parent="Generation" unique_id=49080424 instance=ExtResource("1_rrbon")]
+position = Vector2(592, 336)
+
+[node name="RandomBlock20" parent="Generation" unique_id=1191185226 instance=ExtResource("1_rrbon")]
+position = Vector2(624, 336)
+
+[node name="RandomBlock5" parent="Generation" unique_id=665129090 instance=ExtResource("1_rrbon")]
+position = Vector2(144, 336)
+
+[node name="RandomBlock6" parent="Generation" unique_id=2121765071 instance=ExtResource("1_rrbon")]
+position = Vector2(176, 336)
+
+[node name="RandomBlock7" parent="Generation" unique_id=910294074 instance=ExtResource("1_rrbon")]
+position = Vector2(208, 336)
+
+[node name="RandomBlock8" parent="Generation" unique_id=1604675495 instance=ExtResource("1_rrbon")]
+position = Vector2(240, 336)
+
+[node name="RandomBlock9" parent="Generation" unique_id=727246766 instance=ExtResource("1_rrbon")]
+position = Vector2(272, 336)
+
+[node name="RandomBlock10" parent="Generation" unique_id=1322576296 instance=ExtResource("1_rrbon")]
+position = Vector2(304, 336)
+
+[node name="RandomBlock11" parent="Generation" unique_id=626736590 instance=ExtResource("1_rrbon")]
+position = Vector2(336, 336)
+
+[node name="RandomBlock12" parent="Generation" unique_id=466903827 instance=ExtResource("1_rrbon")]
+position = Vector2(368, 336)
+
+[node name="RandomBlock13" parent="Generation" unique_id=1104078115 instance=ExtResource("1_rrbon")]
+position = Vector2(400, 336)
+
+[node name="RandomBlock14" parent="Generation" unique_id=1140021913 instance=ExtResource("1_rrbon")]
+position = Vector2(432, 336)
+
+[node name="RandomBlock15" parent="Generation" unique_id=910912550 instance=ExtResource("1_rrbon")]
+position = Vector2(464, 336)
+
+[node name="RandomBlock16" parent="Generation" unique_id=145270323 instance=ExtResource("1_rrbon")]
+position = Vector2(496, 336)
+
+[node name="RandomBlock17" parent="Generation" unique_id=861435155 instance=ExtResource("1_rrbon")]
+position = Vector2(528, 336)
+
+[node name="RandomBlock18" parent="Generation" unique_id=1532582339 instance=ExtResource("1_rrbon")]
+position = Vector2(560, 336)
+
+[node name="RandomBlock21" parent="Generation" unique_id=1060263017 instance=ExtResource("1_rrbon")]
+position = Vector2(16, 304)
+
+[node name="RandomBlock24" parent="Generation" unique_id=1334673487 instance=ExtResource("1_rrbon")]
+position = Vector2(112, 304)
+
+[node name="RandomBlock25" parent="Generation" unique_id=72215717 instance=ExtResource("1_rrbon")]
+position = Vector2(592, 304)
+
+[node name="RandomBlock26" parent="Generation" unique_id=2083958505 instance=ExtResource("1_rrbon")]
+position = Vector2(624, 304)
+
+[node name="RandomBlock27" parent="Generation" unique_id=1970261129 instance=ExtResource("1_rrbon")]
+position = Vector2(144, 304)
+
+[node name="RandomBlock28" parent="Generation" unique_id=1099654482 instance=ExtResource("1_rrbon")]
+position = Vector2(176, 304)
+
+[node name="RandomBlock29" parent="Generation" unique_id=2111997050 instance=ExtResource("1_rrbon")]
+position = Vector2(208, 304)
+
+[node name="RandomBlock30" parent="Generation" unique_id=1327994319 instance=ExtResource("1_rrbon")]
+position = Vector2(240, 304)
+
+[node name="RandomBlock31" parent="Generation" unique_id=2022468239 instance=ExtResource("1_rrbon")]
+position = Vector2(272, 304)
+
+[node name="RandomBlock32" parent="Generation" unique_id=960264972 instance=ExtResource("1_rrbon")]
+position = Vector2(304, 304)
+
+[node name="RandomBlock33" parent="Generation" unique_id=1981830249 instance=ExtResource("1_rrbon")]
+position = Vector2(336, 304)
+
+[node name="RandomBlock34" parent="Generation" unique_id=860568381 instance=ExtResource("1_rrbon")]
+position = Vector2(368, 304)
+
+[node name="RandomBlock53" parent="Generation" unique_id=2084393496 instance=ExtResource("1_rrbon")]
+position = Vector2(208, 272)
+
+[node name="RandomBlock54" parent="Generation" unique_id=1115889268 instance=ExtResource("1_rrbon")]
+position = Vector2(240, 272)
+
+[node name="RandomBlock55" parent="Generation" unique_id=589973280 instance=ExtResource("1_rrbon")]
+position = Vector2(272, 272)
+
+[node name="RandomBlock56" parent="Generation" unique_id=184275804 instance=ExtResource("1_rrbon")]
+position = Vector2(304, 272)
+
+[node name="RandomBlock72" parent="Generation" unique_id=318320677 instance=ExtResource("1_rrbon")]
+position = Vector2(336, 272)
+
+[node name="RandomBlock73" parent="Generation" unique_id=172533776 instance=ExtResource("1_rrbon")]
+position = Vector2(368, 272)
+
+[node name="RandomBlock74" parent="Generation" unique_id=1739229892 instance=ExtResource("1_rrbon")]
+position = Vector2(208, 240)
+
+[node name="RandomBlock75" parent="Generation" unique_id=1246332333 instance=ExtResource("1_rrbon")]
+position = Vector2(240, 240)
+
+[node name="RandomBlock82" parent="Generation" unique_id=776626554 instance=ExtResource("1_rrbon")]
+position = Vector2(272, 240)
+
+[node name="RandomBlock83" parent="Generation" unique_id=1854153303 instance=ExtResource("1_rrbon")]
+position = Vector2(304, 240)
+
+[node name="RandomBlock84" parent="Generation" unique_id=201952932 instance=ExtResource("1_rrbon")]
+position = Vector2(336, 240)
+
+[node name="RandomBlock85" parent="Generation" unique_id=736867 instance=ExtResource("1_rrbon")]
+position = Vector2(368, 240)
+
+[node name="RandomBlock86" parent="Generation" unique_id=516706053 instance=ExtResource("1_rrbon")]
+position = Vector2(400, 272)
+
+[node name="RandomBlock87" parent="Generation" unique_id=641078754 instance=ExtResource("1_rrbon")]
+position = Vector2(432, 272)
+
+[node name="RandomBlock88" parent="Generation" unique_id=1124250670 instance=ExtResource("1_rrbon")]
+position = Vector2(464, 272)
+
+[node name="RandomBlock89" parent="Generation" unique_id=437307026 instance=ExtResource("1_rrbon")]
+position = Vector2(400, 240)
+
+[node name="RandomBlock90" parent="Generation" unique_id=1807195926 instance=ExtResource("1_rrbon")]
+position = Vector2(432, 240)
+
+[node name="RandomBlock91" parent="Generation" unique_id=151297649 instance=ExtResource("1_rrbon")]
+position = Vector2(464, 240)
+
+[node name="RandomBlock92" parent="Generation" unique_id=576467429 instance=ExtResource("1_rrbon")]
+position = Vector2(400, 208)
+
+[node name="RandomBlock93" parent="Generation" unique_id=1241066240 instance=ExtResource("1_rrbon")]
+position = Vector2(432, 208)
+
+[node name="RandomBlock94" parent="Generation" unique_id=396315214 instance=ExtResource("1_rrbon")]
+position = Vector2(464, 208)
+
+[node name="RandomBlock95" parent="Generation" unique_id=1472081382 instance=ExtResource("1_rrbon")]
+position = Vector2(400, 176)
+
+[node name="RandomBlock96" parent="Generation" unique_id=1316673147 instance=ExtResource("1_rrbon")]
+position = Vector2(432, 176)
+
+[node name="RandomBlock97" parent="Generation" unique_id=1340041192 instance=ExtResource("1_rrbon")]
+position = Vector2(464, 176)
+
+[node name="RandomBlock35" parent="Generation" unique_id=627964194 instance=ExtResource("1_rrbon")]
+position = Vector2(400, 304)
+
+[node name="RandomBlock36" parent="Generation" unique_id=1950761368 instance=ExtResource("1_rrbon")]
+position = Vector2(432, 304)
+
+[node name="RandomBlock37" parent="Generation" unique_id=1012458016 instance=ExtResource("1_rrbon")]
+position = Vector2(464, 304)
+
+[node name="RandomBlock38" parent="Generation" unique_id=830268406 instance=ExtResource("1_rrbon")]
+position = Vector2(496, 304)
+
+[node name="RandomBlock39" parent="Generation" unique_id=1586578509 instance=ExtResource("1_rrbon")]
+position = Vector2(528, 304)
+
+[node name="RandomBlock40" parent="Generation" unique_id=608883830 instance=ExtResource("1_rrbon")]
+position = Vector2(560, 304)
+
+[node name="RandomBlock22" parent="Generation" unique_id=618322600 instance=ExtResource("1_rrbon")]
+position = Vector2(48, 48)
+
+[node name="RandomBlock23" parent="Generation" unique_id=2100695609 instance=ExtResource("1_rrbon")]
+position = Vector2(528, 48)
+
+[node name="RandomBlock42" parent="Generation" unique_id=218298381 instance=ExtResource("1_rrbon")]
+position = Vector2(560, 48)
+
+[node name="RandomBlock43" parent="Generation" unique_id=46949118 instance=ExtResource("1_rrbon")]
+position = Vector2(80, 48)
+
+[node name="RandomBlock45" parent="Generation" unique_id=1693711525 instance=ExtResource("1_rrbon")]
+position = Vector2(112, 48)
+
+[node name="RandomBlock46" parent="Generation" unique_id=1040685624 instance=ExtResource("1_rrbon")]
+position = Vector2(144, 48)
+
+[node name="RandomBlock50" parent="Generation" unique_id=809085008 instance=ExtResource("1_rrbon")]
+position = Vector2(176, 48)
+
+[node name="RandomBlock51" parent="Generation" unique_id=11085476 instance=ExtResource("1_rrbon")]
+position = Vector2(208, 48)
+
+[node name="RandomBlock52" parent="Generation" unique_id=477328842 instance=ExtResource("1_rrbon")]
+position = Vector2(240, 48)
+
+[node name="RandomBlock57" parent="Generation" unique_id=1303631957 instance=ExtResource("1_rrbon")]
+position = Vector2(400, 48)
+
+[node name="RandomBlock58" parent="Generation" unique_id=821477204 instance=ExtResource("1_rrbon")]
+position = Vector2(432, 48)
+
+[node name="RandomBlock59" parent="Generation" unique_id=1081026765 instance=ExtResource("1_rrbon")]
+position = Vector2(464, 48)
+
+[node name="RandomBlock60" parent="Generation" unique_id=200061138 instance=ExtResource("1_rrbon")]
+position = Vector2(496, 48)
+
+[node name="RandomBlock63" parent="Generation" unique_id=965048864 instance=ExtResource("1_rrbon")]
+position = Vector2(48, 16)
+
+[node name="RandomBlock64" parent="Generation" unique_id=301600087 instance=ExtResource("1_rrbon")]
+position = Vector2(528, 16)
+
+[node name="RandomBlock65" parent="Generation" unique_id=106836726 instance=ExtResource("1_rrbon")]
+position = Vector2(560, 16)
+
+[node name="RandomBlock66" parent="Generation" unique_id=1687173365 instance=ExtResource("1_rrbon")]
+position = Vector2(80, 16)
+
+[node name="RandomBlock67" parent="Generation" unique_id=1383467239 instance=ExtResource("1_rrbon")]
+position = Vector2(112, 16)
+
+[node name="RandomBlock68" parent="Generation" unique_id=1944286357 instance=ExtResource("1_rrbon")]
+position = Vector2(144, 16)
+
+[node name="RandomBlock69" parent="Generation" unique_id=96953617 instance=ExtResource("1_rrbon")]
+position = Vector2(176, 16)
+
+[node name="RandomBlock70" parent="Generation" unique_id=781947511 instance=ExtResource("1_rrbon")]
+position = Vector2(208, 16)
+
+[node name="RandomBlock71" parent="Generation" unique_id=393739852 instance=ExtResource("1_rrbon")]
+position = Vector2(240, 16)
+
+[node name="RandomBlock76" parent="Generation" unique_id=1353546450 instance=ExtResource("1_rrbon")]
+position = Vector2(400, 16)
+
+[node name="RandomBlock77" parent="Generation" unique_id=1238315569 instance=ExtResource("1_rrbon")]
+position = Vector2(432, 16)
+
+[node name="RandomBlock78" parent="Generation" unique_id=868395529 instance=ExtResource("1_rrbon")]
+position = Vector2(464, 16)
+
+[node name="RandomBlock79" parent="Generation" unique_id=1213204554 instance=ExtResource("1_rrbon")]
+position = Vector2(496, 16)
+
+[node name="RandomBlock41" parent="Generation" unique_id=1850377735 instance=ExtResource("1_rrbon")]
+position = Vector2(16, 272)
+
+[node name="RandomBlock80" parent="Generation" unique_id=1214675507 instance=ExtResource("1_rrbon")]
+position = Vector2(16, 48)
+
+[node name="RandomBlock81" parent="Generation" unique_id=1047012408 instance=ExtResource("1_rrbon")]
+position = Vector2(16, 16)
+
+[node name="RandomBlock44" parent="Generation" unique_id=192802723 instance=ExtResource("1_rrbon")]
+position = Vector2(48, 304)
+
+[node name="RandomBlock47" parent="Generation" unique_id=276932447 instance=ExtResource("1_rrbon")]
+position = Vector2(80, 304)
+
+[node name="RandomBlock48" parent="Generation" unique_id=50370629 instance=ExtResource("1_rrbon")]
+position = Vector2(592, 48)
+
+[node name="RandomBlock49" parent="Generation" unique_id=201665552 instance=ExtResource("1_rrbon")]
+position = Vector2(624, 48)
+
+[node name="RandomBlock61" parent="Generation" unique_id=309227163 instance=ExtResource("1_rrbon")]
+position = Vector2(592, 16)
+
+[node name="RandomBlock62" parent="Generation" unique_id=2062605178 instance=ExtResource("1_rrbon")]
+position = Vector2(624, 16)
+
+[node name="BlowDarts" parent="Generation" unique_id=1806362700 instance=ExtResource("2_rrbon")]
+position = Vector2(496, 272)

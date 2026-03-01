@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bessd3kytv7j0"]
+
+[ext_resource type="AudioStream" uid="uid://bmftv2x364cvi" path="res://Zone1/Hit_Hurt2.wav" id="1_h3ae8"]
+[ext_resource type="Script" uid="uid://dyw1oj3raw1qx" path="res://hit_sfx.gd" id="2_it0iv"]
+
+[node name="HitSFX" type="AudioStreamPlayer2D" unique_id=1728062768]
+stream = ExtResource("1_h3ae8")
+volume_db = -16.0
+max_distance = 4096.0
+script = ExtResource("2_it0iv")
+
+[connection signal="finished" from="." to="." method="_on_finished"]

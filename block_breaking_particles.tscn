@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://b54w7ceqls2j2"]
+
+[ext_resource type="Script" uid="uid://wfvnls74hjex" path="res://block_breaking_particles.gd" id="1_y1ekj"]
+
+[sub_resource type="Curve" id="Curve_gjl4y"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.87288135, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[node name="BlockBreakingParticles" type="CPUParticles2D" unique_id=1143978137]
+z_index = 5
+emitting = false
+lifetime = 0.6
+one_shot = true
+explosiveness = 1.0
+randomness = 1.0
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 100.0
+angular_velocity_min = -50.0
+angular_velocity_max = 50.0
+linear_accel_min = -10.0
+radial_accel_min = -60.0
+radial_accel_max = 60.0
+damping_max = 5.0
+scale_amount_min = 5.0
+scale_amount_max = 10.0
+scale_amount_curve = SubResource("Curve_gjl4y")
+color = Color(0.61907715, 0.26178113, 0.13550335, 1)
+script = ExtResource("1_y1ekj")
+
+[connection signal="finished" from="." to="." method="_on_finished"]

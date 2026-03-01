@@ -1,0 +1,239 @@
+[gd_scene format=3 uid="uid://b1cbk5xup6f88"]
+
+[ext_resource type="Script" uid="uid://yd4oclwfge1a" path="res://tutorial.gd" id="1_rwowx"]
+[ext_resource type="PackedScene" uid="uid://c8lhnn6qfdugo" path="res://player.tscn" id="1_yb1ct"]
+[ext_resource type="PackedScene" uid="uid://b7g8het5ptpm2" path="res://random_block.tscn" id="2_ehuit"]
+[ext_resource type="Texture2D" uid="uid://f87rbxs645ni" path="res://ItemSprites/Pedestal.png" id="3_5mrt3"]
+[ext_resource type="Texture2D" uid="uid://djubj6633kcxw" path="res://Blocks/svira_new.png" id="4_rwowx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5mrt3"]
+size = Vector2(640, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hu44a"]
+size = Vector2(168, 20)
+
+[node name="Tutorial" type="Node2D" unique_id=980715386]
+script = ExtResource("1_rwowx")
+
+[node name="Player" parent="." unique_id=1571049023 instance=ExtResource("1_yb1ct")]
+position = Vector2(96, 224)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=464286814]
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D" unique_id=1965076812]
+offset_top = 336.0
+offset_right = 640.0
+offset_bottom = 376.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1607209384]
+position = Vector2(320, 356)
+shape = SubResource("RectangleShape2D_5mrt3")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=2113148698]
+position = Vector2(-24, 56)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_5mrt3")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=377503847]
+position = Vector2(640, 0)
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D2" unique_id=2130922155]
+offset_top = 336.0
+offset_right = 640.0
+offset_bottom = 376.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=729263920]
+position = Vector2(320, 356)
+shape = SubResource("RectangleShape2D_5mrt3")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=276306513]
+position = Vector2(1280, 0)
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D3" unique_id=343994782]
+offset_left = -136.0
+offset_top = 336.0
+offset_right = 504.0
+offset_bottom = 376.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=1666951370]
+position = Vector2(184, 356)
+shape = SubResource("RectangleShape2D_5mrt3")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D3" unique_id=946232155]
+position = Vector2(656, 56)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_5mrt3")
+
+[node name="Label" type="Label" parent="." unique_id=181726042]
+offset_left = 32.0
+offset_top = 176.0
+offset_right = 186.0
+offset_bottom = 199.0
+text = "Move Using A and D"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=783738492]
+offset_left = 32.0
+offset_top = 160.0
+offset_right = 186.0
+offset_bottom = 183.0
+text = "Jump with Space"
+horizontal_alignment = 1
+
+[node name="Label3" type="Label" parent="." unique_id=525175727]
+offset_left = 560.0
+offset_top = 16.0
+offset_right = 768.0
+offset_bottom = 91.0
+text = "You can damage blocks
+and eventually break them
+by left clicking"
+horizontal_alignment = 1
+
+[node name="Label4" type="Label" parent="." unique_id=1857864977]
+offset_left = 560.0
+offset_top = 96.0
+offset_right = 768.0
+offset_bottom = 171.0
+text = "You swing your pickaxe
+in the direction
+of your mouse"
+horizontal_alignment = 1
+
+[node name="Label5" type="Label" parent="." unique_id=342981790]
+offset_left = 800.0
+offset_top = 80.0
+offset_right = 1028.0
+offset_bottom = 233.0
+text = "Get coins for mining
+Amethys is the most valuable
+diamonds are 2nd
+gold 3rd
+iron 4th
+then dirt"
+horizontal_alignment = 1
+
+[node name="Label6" type="Label" parent="." unique_id=1655174962]
+offset_left = 1192.0
+offset_top = 64.0
+offset_right = 1420.0
+offset_bottom = 191.0
+text = "Watch out for enemies in 
+the dungeon, rats
+poison dart towers and
+spikes"
+horizontal_alignment = 1
+
+[node name="Label10" type="Label" parent="." unique_id=1151257830]
+offset_left = 984.0
+offset_top = 160.0
+offset_right = 1243.0
+offset_bottom = 287.0
+text = "Every day your boss will request
+more money from you, from your
+leftover money you can
+buy upgrades to earn
+more money"
+horizontal_alignment = 1
+
+[node name="Label8" type="Label" parent="." unique_id=446063797]
+offset_left = 1384.0
+offset_top = 152.0
+offset_right = 1612.0
+offset_bottom = 279.0
+text = "Buy upgrades by going next to
+pedestals and clicking
+E"
+horizontal_alignment = 1
+
+[node name="Label9" type="Label" parent="." unique_id=2067361374]
+offset_left = 1504.0
+offset_top = 232.0
+offset_right = 1738.0
+offset_bottom = 359.0
+text = "Or reroll the items
+by pressing E next to
+the switch thingy"
+horizontal_alignment = 1
+
+[node name="Label7" type="Label" parent="." unique_id=1341564135]
+offset_left = 1688.0
+offset_top = 280.0
+offset_right = 1916.0
+offset_bottom = 304.0
+text = "Jump down to start"
+horizontal_alignment = 1
+
+[node name="RandomBlock" parent="." unique_id=15789624 instance=ExtResource("2_ehuit")]
+position = Vector2(240, 320)
+
+[node name="RandomBlock2" parent="." unique_id=2039784402 instance=ExtResource("2_ehuit")]
+position = Vector2(240, 288)
+
+[node name="RandomBlock3" parent="." unique_id=881900415 instance=ExtResource("2_ehuit")]
+position = Vector2(272, 320)
+
+[node name="RandomBlock4" parent="." unique_id=788766153 instance=ExtResource("2_ehuit")]
+position = Vector2(272, 288)
+
+[node name="RandomBlock15" parent="." unique_id=1507991665 instance=ExtResource("2_ehuit")]
+position = Vector2(208, 320)
+
+[node name="RandomBlock16" parent="." unique_id=678549259 instance=ExtResource("2_ehuit")]
+position = Vector2(176, 320)
+
+[node name="RandomBlock5" parent="." unique_id=1440431801 instance=ExtResource("2_ehuit")]
+position = Vector2(656, 320)
+
+[node name="RandomBlock6" parent="." unique_id=236417015 instance=ExtResource("2_ehuit")]
+position = Vector2(688, 320)
+
+[node name="RandomBlock7" parent="." unique_id=449677844 instance=ExtResource("2_ehuit")]
+position = Vector2(656, 288)
+
+[node name="RandomBlock8" parent="." unique_id=976976163 instance=ExtResource("2_ehuit")]
+position = Vector2(688, 288)
+
+[node name="RandomBlock9" parent="." unique_id=368426523 instance=ExtResource("2_ehuit")]
+position = Vector2(656, 256)
+
+[node name="RandomBlock10" parent="." unique_id=1374351783 instance=ExtResource("2_ehuit")]
+position = Vector2(688, 256)
+
+[node name="RandomBlock11" parent="." unique_id=1930968796 instance=ExtResource("2_ehuit")]
+position = Vector2(656, 224)
+
+[node name="RandomBlock12" parent="." unique_id=998671103 instance=ExtResource("2_ehuit")]
+position = Vector2(688, 224)
+
+[node name="RandomBlock13" parent="." unique_id=921563192 instance=ExtResource("2_ehuit")]
+position = Vector2(656, 192)
+
+[node name="RandomBlock14" parent="." unique_id=1537775794 instance=ExtResource("2_ehuit")]
+position = Vector2(688, 192)
+
+[node name="Pedestal" type="Sprite2D" parent="." unique_id=199855958]
+position = Vector2(1444, 316)
+scale = Vector2(3.5, 2.5)
+texture = ExtResource("3_5mrt3")
+
+[node name="SviraNew" type="Sprite2D" parent="." unique_id=938794464]
+position = Vector2(1556, 320)
+scale = Vector2(1.5, 2)
+texture = ExtResource("4_rwowx")
+hframes = 3
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2003370428]
+collision_layer = 15
+collision_mask = 15
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=8849891]
+position = Vector2(1860, 400)
+shape = SubResource("RectangleShape2D_hu44a")
+
+[node name="Timer" type="Timer" parent="." unique_id=1674944876]
+one_shot = true
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
